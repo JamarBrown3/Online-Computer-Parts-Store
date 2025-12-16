@@ -1,0 +1,180 @@
+ /*
+
+ Student ID: 23778313
+
+Student Name: Jamar Brown
+
+*/
+
+
+
+
+ body {
+     font-family: Arial, Helvetica, sans-serif;
+     margin: 0;
+     background-image: url('/images/Computer_website_background.jpg');
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-position: center;
+     background-attachment: fixed;
+
+
+     background-color: rgba(0, 0, 0, 0.3);
+     background-blend-mode: darken;
+ }
+
+ html {
+     box-sizing: border-box;
+ }
+
+ *,
+ *:before,
+ *:after {
+     box-sizing: inherit;
+ }
+
+ .column {
+     float: left;
+     width: 33.3%;
+     margin-bottom: 16px;
+     padding: 0 8px;
+ }
+
+ .card {
+     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+     margin: 8px;
+     background-color: rgba(255, 255, 255, 0.9);
+
+ }
+
+ .about-section {
+     padding: 50px;
+     text-align: center;
+
+     color: white;
+     background-image: url('/images/Game_store_background1.jpg');
+     background-size: cover;
+     background-repeat: no-repeat;
+ }
+
+ .container {
+     padding: 0 16px;
+ }
+
+ .container::after,
+ .row::after {
+     content: "";
+     clear: both;
+     display: table;
+ }
+
+ .title {
+     color: grey;
+ }
+
+ .button {
+     border: none;
+     outline: 0;
+     display: inline-block;
+     padding: 8px;
+     color: white;
+     background-color: #000;
+     text-align: center;
+     cursor: pointer;
+     width: 100%;
+ }
+
+ .button:hover {
+     background-color: #555;
+ }
+
+ @media screen and (max-width: 650px) {
+     .column {
+         width: 100%;
+         display: block;
+     }
+ }
+
+ .aprocate {
+     color: rgb(198, 68, 24);
+     font-size: 4em;
+ }
+
+ .center {
+     text-align: center;
+ }
+
+ .aprocate2 {
+     color: rgb(198, 68, 24);
+     font-size: 2em;
+ }
+
+ .topnav {
+     overflow: hidden;
+     background-color: #2649c6c9;
+ }
+
+ .topnav a {
+     float: left;
+     color: #f2f2f2;
+     text-align: center;
+     padding: 14px 16px;
+     text-decoration: none;
+     font-size: 17px;
+ }
+
+ .topnav a:hover {
+     background-color: #ddd;
+     color: black;
+ }
+
+ .topnav a.active {
+     background-color: #04AA6D;
+     color: white;
+ }
+
+ .nav-button {
+     display: inline-block;
+     padding: 10px 20px;
+     margin: 4px;
+     background-color: red;
+     color: white;
+     text-decoration: none;
+     border-radius: 5px;
+     transition: background-color 0.3s;
+ }
+
+ .nav-button:hover {
+     background-color: darkred;
+ }
+
+ .nav-button.active {
+     background-color: green;
+ }
+
+ .card img {
+     width: 100%;
+     height: 625px;
+     /* This is to adjust the height of my photo and the ai photos because
+    all the other photos is to big.*/
+     object-fit: cover;
+     object-position: center;
+ }
+
+ .content-box {
+     background-color: rgba(255, 255, 255, 0.95);
+     margin: 40px auto;
+     padding: 30px;
+     border-radius: 10px;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+     max-width: 1200px;
+     text-align: center;
+ }
+ .cart-count {
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    margin-left: 5px;
+}

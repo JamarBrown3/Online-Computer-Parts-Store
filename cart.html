@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jamar Brown">
+    <meta name="description" content="This is the page that has information on the cart">
+    <title>Checkout Cart</title>
+    <link rel="stylesheet" href="css/product_styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+            
+</head>
+<body>
+        <div class ="topnav" id="javascript_links"></div>
+        
+        <div class="about-section">
+            <h1 class="aprocate"><span class="content-box">Checkout Cart</span></h1>
+             <div>&nbsp;</div>
+            <p class="color_orange"><span class="content-box">This is for the check out for the cart.</span></p>
+        </div>
+
+        <div class="content-box">
+        <table border="1" class="center table_center">
+            <thead>
+                    <tr>
+                        <th>Product Image</th>
+                        <th>Product Name</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total Amount For Each Product</th>
+                        <th>Remove Button</th>
+                    </tr>
+            </thead>
+            <tbody id="cart-items"></tbody>
+
+        </table>
+         <div>&nbsp;</div>
+        <input type="button" class="button3"  onclick="clearCart()" value="Clear Cart">
+        <p class="bigger_font"> Total Amount For all products: <span  class="bigger_font" id="cart-total-amount">$0.00</span></p>
+
+        </div>
+
+         <script src="js/cart.js"></script> <!--Links to java script for links-->
+                                            <!--This will also load all cart information as-->
+    </body>
+</html>
